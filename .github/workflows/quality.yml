@@ -1,0 +1,24 @@
+name: Local quality checks
+on: [push, pull_request]
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run qa:all
+      - run: npm run test:e2e
+      - run: npm run test:ar:poses
+      - run: node tools/release.mjs
+      - run: npm run test:production
+      - run: npm audit --omit=dev
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: test-results
+          path: artifacts/qa/e2e

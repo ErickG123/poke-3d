@@ -1,0 +1,58 @@
+.ar-view {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  background: #10191f;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 14px 0;
+}
+.ar-view video {
+  width: 100%;
+  display: block;
+}
+.ar-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.studio-panel > a {
+  display: inline-flex;
+  text-decoration: none;
+  margin-top: 12px;
+}
+
+.view-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 12px;
+}
+.view-switch button {
+  background: #1b2931;
+  border: 1px solid #35464e;
+  border-radius: 7px;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #acbec5;
+}
+.view-switch button[aria-pressed="true"] {
+  background: #25443a;
+  color: #a9ecd0;
+  border-color: #46735e;
+}
+.studio-panel > a {
+  color: #a8e6cb;
+}
+
+.xr-button {
+  position: absolute;
+  right: 55px;
+  bottom: 38px;
+  z-index: 3;
+  background: #172c34c9;
+  border: 1px solid #64817f;
+  border-radius: 7px;
+  padding: 8px;
+  font-size: 12px;
+}

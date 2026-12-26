@@ -1,0 +1,35 @@
+name: Deploy architecture checks
+on: [push, pull_request]
+jobs:
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: rift
+          POSTGRES_PASSWORD: local-test-only
+          POSTGRES_DB: rift_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U rift -d rift_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_ENV: test
+      DATABASE_URL: postgresql://rift:local-test-only@127.0.0.1:5432/rift_test
+      DATABASE_MIGRATION_URL: postgresql://rift:local-test-only@127.0.0.1:5432/rift_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run db:migrate -- test
+      - run: npm run qa:db
+      - run: npm run build:vercel
+      - run: npm run qa:deploy

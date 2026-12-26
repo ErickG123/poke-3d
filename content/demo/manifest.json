@@ -1,0 +1,376 @@
+{
+  "format": 1,
+  "id": "rift-demo",
+  "version": "1.0.0",
+  "name": "Rift · Expedição",
+  "author": "Arena Rift XR",
+  "authorization": "Conteúdo procedural original deste projeto",
+  "distribution": "redistributable",
+  "rules": "1.2.0",
+  "moves": [
+    {
+      "id": "spark",
+      "name": "Faísca Solar",
+      "element": "brasa",
+      "power": 38,
+      "accuracy": 0.95,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#ff8857",
+      "status": "scorch"
+    },
+    {
+      "id": "flare",
+      "name": "Erupção Rubra",
+      "element": "brasa",
+      "power": 57,
+      "accuracy": 0.8,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#ff8857",
+      "status": "scorch"
+    },
+    {
+      "id": "ash",
+      "name": "Véu de Cinzas",
+      "element": "brasa",
+      "power": 0,
+      "accuracy": 1,
+      "effect": "guard",
+      "priority": 2,
+      "uses": 12,
+      "color": "#ff8857"
+    },
+    {
+      "id": "pulse",
+      "name": "Pulso Térmico",
+      "element": "brasa",
+      "power": 30,
+      "accuracy": 1,
+      "effect": "damage",
+      "priority": 1,
+      "uses": 12,
+      "color": "#ff8857"
+    },
+    {
+      "id": "jet",
+      "name": "Jato Prismático",
+      "element": "maré",
+      "power": 38,
+      "accuracy": 0.95,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#55d9ed",
+      "status": "chill"
+    },
+    {
+      "id": "tide",
+      "name": "Maré Crescente",
+      "element": "maré",
+      "power": 56,
+      "accuracy": 0.8,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#55d9ed",
+      "status": "chill"
+    },
+    {
+      "id": "mist",
+      "name": "Névoa Vital",
+      "element": "maré",
+      "power": 0,
+      "accuracy": 1,
+      "effect": "heal",
+      "priority": 0,
+      "uses": 12,
+      "color": "#55d9ed"
+    },
+    {
+      "id": "drop",
+      "name": "Gota Ágil",
+      "element": "maré",
+      "power": 28,
+      "accuracy": 1,
+      "effect": "damage",
+      "priority": 1,
+      "uses": 12,
+      "color": "#55d9ed"
+    },
+    {
+      "id": "leaf",
+      "name": "Lâmina Foliar",
+      "element": "flora",
+      "power": 40,
+      "accuracy": 0.95,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#a2e36b"
+    },
+    {
+      "id": "bloom",
+      "name": "Flor da Aurora",
+      "element": "flora",
+      "power": 53,
+      "accuracy": 0.85,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#a2e36b"
+    },
+    {
+      "id": "root",
+      "name": "Raiz Guardiã",
+      "element": "flora",
+      "power": 0,
+      "accuracy": 1,
+      "effect": "guard",
+      "priority": 2,
+      "uses": 12,
+      "color": "#a2e36b"
+    },
+    {
+      "id": "dew",
+      "name": "Seiva Clara",
+      "element": "flora",
+      "power": 0,
+      "accuracy": 1,
+      "effect": "heal",
+      "priority": 0,
+      "uses": 12,
+      "color": "#a2e36b"
+    },
+    {
+      "id": "stone",
+      "name": "Estilhaço",
+      "element": "mineral",
+      "power": 40,
+      "accuracy": 0.95,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#c3a0ff"
+    },
+    {
+      "id": "quake",
+      "name": "Ruptura Sísmica",
+      "element": "mineral",
+      "power": 58,
+      "accuracy": 0.8,
+      "effect": "damage",
+      "priority": 0,
+      "uses": 12,
+      "color": "#c3a0ff"
+    },
+    {
+      "id": "shell",
+      "name": "Casca Geódica",
+      "element": "mineral",
+      "power": 0,
+      "accuracy": 1,
+      "effect": "guard",
+      "priority": 2,
+      "uses": 12,
+      "color": "#c3a0ff"
+    },
+    {
+      "id": "shard",
+      "name": "Fragmento Veloz",
+      "element": "mineral",
+      "power": 30,
+      "accuracy": 1,
+      "effect": "damage",
+      "priority": 1,
+      "uses": 12,
+      "color": "#c3a0ff"
+    }
+  ],
+  "creatures": [
+    {
+      "id": "cinder",
+      "name": "Cindervolt",
+      "element": "brasa",
+      "hp": 110,
+      "attack": 34,
+      "defense": 23,
+      "speed": 30,
+      "moves": [
+        "spark",
+        "flare",
+        "ash",
+        "pulse"
+      ],
+      "body": "biped",
+      "color": "#e76539",
+      "accent": "#ffd36c",
+      "description": "Um guardião de brasas com uma crista de cobre.",
+      "sprite": "cinder.png",
+      "framing": {
+        "pivotX": 48,
+        "zoom": 1.25,
+        "pivotY": 69
+      }
+    },
+    {
+      "id": "tidefin",
+      "name": "Nacarim",
+      "element": "maré",
+      "hp": 120,
+      "attack": 29,
+      "defense": 28,
+      "speed": 23,
+      "moves": [
+        "jet",
+        "tide",
+        "mist",
+        "drop"
+      ],
+      "body": "amphibian",
+      "color": "#288fae",
+      "accent": "#75f0dc",
+      "description": "Um anfíbio de carapaça translúcida das costas ventosas.",
+      "sprite": "tidefin.png",
+      "framing": {
+        "pivotX": 48,
+        "zoom": 1.25,
+        "pivotY": 69
+      }
+    },
+    {
+      "id": "bramble",
+      "name": "Silvafim",
+      "element": "flora",
+      "hp": 105,
+      "attack": 30,
+      "defense": 24,
+      "speed": 34,
+      "moves": [
+        "leaf",
+        "bloom",
+        "root",
+        "dew"
+      ],
+      "body": "quad",
+      "color": "#529e55",
+      "accent": "#c4ee72",
+      "description": "Um corredor de quatro patas que brota entre raízes.",
+      "sprite": "bramble.png",
+      "framing": {
+        "pivotX": 48,
+        "zoom": 1.25,
+        "pivotY": 69
+      }
+    },
+    {
+      "id": "geode",
+      "name": "Geodraco",
+      "element": "mineral",
+      "hp": 135,
+      "attack": 32,
+      "defense": 35,
+      "speed": 17,
+      "moves": [
+        "stone",
+        "quake",
+        "shell",
+        "shard"
+      ],
+      "body": "rock",
+      "color": "#76619e",
+      "accent": "#d5adff",
+      "description": "Um colosso mineral de placas cristalinas.",
+      "sprite": "geode.png",
+      "framing": {
+        "pivotX": 48,
+        "zoom": 1.25,
+        "pivotY": 69
+      }
+    },
+    {
+      "id": "zephyr",
+      "name": "Alavento",
+      "element": "flora",
+      "hp": 100,
+      "attack": 31,
+      "defense": 22,
+      "speed": 38,
+      "moves": [
+        "leaf",
+        "bloom",
+        "dew",
+        "drop"
+      ],
+      "body": "fly",
+      "color": "#45a98b",
+      "accent": "#e1ee87",
+      "description": "Uma criatura alada que percorre as correntes verdes.",
+      "sprite": "zephyr.png",
+      "framing": {
+        "pivotX": 48,
+        "zoom": 1.5,
+        "pivotY": 65
+      }
+    },
+    {
+      "id": "emberling",
+      "name": "Fagulume",
+      "element": "brasa",
+      "hp": 108,
+      "attack": 32,
+      "defense": 25,
+      "speed": 32,
+      "moves": [
+        "spark",
+        "pulse",
+        "ash",
+        "stone"
+      ],
+      "body": "plant",
+      "color": "#c44c52",
+      "accent": "#ffb76c",
+      "description": "Um broto incandescente protegido por pétalas rígidas.",
+      "sprite": "emberling.png",
+      "framing": {
+        "pivotX": 48,
+        "zoom": 1.25,
+        "pivotY": 69
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cinder.png",
+      "sha256": "9084cab8692f2a94eef6683cd8432272ea45a33472eedf72d180b58e3c226482",
+      "authorization": "Arte procedural original do Arena Rift XR"
+    },
+    {
+      "path": "tidefin.png",
+      "sha256": "9f36f54a5b93836577ea2adaaa92aa04b87b8bee7e21b473789697a9d093c1c9",
+      "authorization": "Arte procedural original do Arena Rift XR"
+    },
+    {
+      "path": "bramble.png",
+      "sha256": "db37ad4fab0fcdd733c766b309936450b5216619bf1b8083bce33e2c70cf9fb6",
+      "authorization": "Arte procedural original do Arena Rift XR"
+    },
+    {
+      "path": "geode.png",
+      "sha256": "8cf7fb5f83502fac89fcd49a4875293dc8c0434ce78e44b4f36b4f4a4f3b9317",
+      "authorization": "Arte procedural original do Arena Rift XR"
+    },
+    {
+      "path": "zephyr.png",
+      "sha256": "2d6d6a424df619154a0502ceb393e8db17b0312c5b862d155e807f4f3b7b33ab",
+      "authorization": "Arte procedural original do Arena Rift XR"
+    },
+    {
+      "path": "emberling.png",
+      "sha256": "4aa96b98a1ec03d12e5fa2aa256619a7e8630196063c4a8d7cfe5afae5915426",
+      "authorization": "Arte procedural original do Arena Rift XR"
+    }
+  ]
+}

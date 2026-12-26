@@ -1,0 +1,49 @@
+{
+  "apps/server": [
+    "packages/battle-engine",
+    "packages/battle-protocol",
+    "packages/catalog",
+    "packages/competition",
+    "packages/doubles",
+    "packages/replay"
+  ],
+  "apps/studio": [
+    "packages/battle-engine",
+    "packages/catalog",
+    "packages/effects",
+    "packages/renderer",
+    "packages/scene-content"
+  ],
+  "apps/web": [
+    "apps/studio",
+    "packages/ar-tracking",
+    "packages/battle-engine",
+    "packages/catalog",
+    "packages/competition",
+    "packages/doubles",
+    "packages/effects",
+    "packages/renderer",
+    "packages/replay",
+    "packages/scene-content"
+  ],
+  "packages/ar-tracking": [],
+  "packages/battle-engine": ["packages/catalog"],
+  "packages/battle-protocol": ["packages/catalog"],
+  "packages/catalog": [],
+  "packages/competition": [],
+  "packages/doubles": ["packages/battle-engine", "packages/catalog"],
+  "packages/effects": ["packages/catalog"],
+  "packages/renderer": [
+    "packages/ar-tracking",
+    "packages/catalog",
+    "packages/effects",
+    "packages/scene-content"
+  ],
+  "packages/replay": [
+    "packages/battle-engine",
+    "packages/battle-protocol",
+    "packages/catalog",
+    "packages/doubles"
+  ],
+  "packages/scene-content": []
+}

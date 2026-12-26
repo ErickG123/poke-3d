@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["node", "webxr"],
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true
+  },
+  "include": [
+    "apps",
+    "packages",
+    "tests",
+    "vite.config.ts",
+    "playwright.config.ts",
+    "api",
+    "tools/db-migrate.ts",
+    "tools/db-import-sqlite.ts",
+    "tools/cloud-dev.ts",
+    "tools/qa-deploy.ts",
+    "tools/qa-db-migrations.ts"
+  ]
+}

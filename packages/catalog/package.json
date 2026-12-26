@@ -1,0 +1,10 @@
+{
+  "name": "@arena-rift/catalog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./sprite-framing": "./src/sprite-framing.ts"
+  }
+}

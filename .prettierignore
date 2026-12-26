@@ -1,0 +1,15 @@
+.tools/
+node_modules/
+dist/
+artifacts/
+apps/web/public/generated/
+content/demo/
+content/cloud-catalog-index.json
+prompts/
+BASE-COMUM.md
+LEIA-ME.md
+PROMPT-MESTRE.md
+data/
+test-results/
+playwright-report/
+package-lock.json
